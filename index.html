@@ -35,8 +35,13 @@
             text-decoration: line-through;
             color: rgb(255, 255, 255, .5);
         }
+
+        body {
+             background-color: rgb(25, 25, 25);
+             color: rgb(255, 255, 255);
+            font-family: Inter, sans-serif;
+}
     </style>
-    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <input type="text" id="taskInput" placeholder="new task">
@@ -71,7 +76,7 @@
             span.textContent = text;
 
             checkbox.addEventListener('change', function() {
-                saveTasks(); // حفظ لو تغيرت حالة الشيك بوكس
+                saveTasks();
             });
 
             li.appendChild(checkbox);
